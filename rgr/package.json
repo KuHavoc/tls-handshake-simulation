@@ -1,0 +1,7 @@
+{
+  "name": "tls-handshake-simulation",
+  "version": "1.0.0",
+  "description": "РГР: імітація TLS/SSL рукостискання та передача даних захищеним каналом",
+  "scripts": { "server": "node server.js", "client": "node client.js" },
+  "license": "MIT"
+}
